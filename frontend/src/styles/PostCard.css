@@ -1,0 +1,36 @@
+.post-card {
+  background: white;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: 0.4s;
+}
+
+.post-card:hover {
+  transform: translateY(-6px);
+}
+
+.post-header {
+  margin-bottom: 15px;
+}
+
+.author-name {
+  background: #dbeafe;
+  color: #2563eb;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.post-card h2 {
+  font-size: 28px;
+  margin-bottom: 18px;
+  color: #111827;
+}
+
+.post-card p {
+  color: #4b5563;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
